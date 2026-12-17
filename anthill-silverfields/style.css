@@ -1,0 +1,19 @@
+/*
+Theme Name: Anthill Silverfields
+Author: Monisha Sathyanarayanan
+Description: Custom WordPress theme for Anthill Silverfields real estate website.
+Version: 1.0.0
+Text Domain: anthill-silverfields
+License: GNU General Public License v2 or later
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f7f3;
+    color: #53665b;
+}
