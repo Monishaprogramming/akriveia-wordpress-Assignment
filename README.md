@@ -3,6 +3,11 @@
 **Technical Assessment \| Akriveia Tech**\
 **Developed by:** Monisha Sathyanarayanan
 
+View Live Website:
+https://1343110.eu9.myftpupload.com/
+
+Hosting: GoDaddy Managed WordPress – 7-day trial. The live demo is temporarily available.
+
 ## 1. Project Overview
 
 Anthill Silverfields is a responsive real estate landing page developed using a custom WordPress theme, based on the supplied assessment design. The project combines a premium visual experience, interactive property information, dashboard-managed content and enquiry management.
